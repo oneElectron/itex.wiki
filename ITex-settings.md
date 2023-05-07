@@ -55,3 +55,16 @@ toml:
 compile_bib = true
 ```
 
+# debug 
+(will be released in v1.3.5)
+Allows you to tell ITex to always build with debug output
+
+### Usage
+cli:
+```
+itex set debug true
+```
+toml:
+```toml
+debug = true
+```
