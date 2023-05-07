@@ -12,7 +12,7 @@ Or If you prefer to manually edit the itex-build.toml file:
 default_filename = "example"
 ```
 
-## Usage
+### Usage
 cli:
 ```
 itex set default_filename main
@@ -32,7 +32,7 @@ tex_filename = "main"
 ```
 This will compile main.tex because tex_filename overrides default_filename.
 
-## Usage
+### Usage
 cli:
 ```
 itex set tex_filename main
@@ -45,7 +45,7 @@ tex_filename = "main"
 # compile_bib
 compile_bib is a boolean that ensures the bib file will be compiled into your project. 
 
-## Usage
+### Usage
 cli:
 ```
 itex set compile_bib true
