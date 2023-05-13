@@ -21,7 +21,7 @@ toml:
 ```toml
 default_filename = "main"
 ```
-
+Added in v1.3.0
 
 # tex_filename
 tex_filename provides a way to set the name of you tex file independently of the default_filename.
@@ -41,9 +41,10 @@ toml:
 ```toml
 tex_filename = "main"
 ```
+Added in v1.3.0
 
 # compile_bib
-compile_bib is a boolean that ensures the bib file will be compiled into your project. 
+compile_bib is a boolean that ensures the bib file will be compiled into your project.
 
 ### Usage
 cli:
@@ -54,9 +55,9 @@ toml:
 ```toml
 compile_bib = true
 ```
+Added in v1.3.4
 
 # debug 
-(will be released in v1.3.5)
 Allows you to tell ITex to always build with debug output
 
 ### Usage
@@ -68,3 +69,4 @@ toml:
 ```toml
 debug = true
 ```
+Added in v1.3.5
