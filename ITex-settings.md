@@ -74,6 +74,7 @@ Added in v1.3.5
 # draft_mode
 ```draft_mode``` allows you to specify that the default build action should build your pdf in draft mode.
 
+### Usage
 cli:
 ```
 itex set draft_mode true
