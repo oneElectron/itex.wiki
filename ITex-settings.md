@@ -11,6 +11,7 @@ Or If you prefer to manually edit the itex-build.toml file:
 ```toml
 default_filename = "example"
 ```
+removed in v1.4.0
 
 ### Usage
 cli:
