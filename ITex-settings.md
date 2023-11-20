@@ -22,7 +22,7 @@ toml:
 default_filename = "main"
 ```
 
-Added in v1.3.0
+Added in v1.3.0  
 removed in v1.4.0
 
 # tex_filename
