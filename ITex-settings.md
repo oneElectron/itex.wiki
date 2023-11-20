@@ -23,7 +23,7 @@ default_filename = "main"
 ```
 
 Added in v1.3.0  
-removed in v1.4.0
+Removed in v1.4.0
 
 # tex_filename
 tex_filename provides a way to set the name of you tex file independently of the default_filename.
