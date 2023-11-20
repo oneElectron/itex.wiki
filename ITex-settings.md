@@ -11,7 +11,6 @@ Or If you prefer to manually edit the itex-build.toml file:
 ```toml
 default_filename = "example"
 ```
-removed in v1.4.0
 
 ### Usage
 cli:
@@ -22,7 +21,9 @@ toml:
 ```toml
 default_filename = "main"
 ```
+
 Added in v1.3.0
+removed in v1.4.0
 
 # tex_filename
 tex_filename provides a way to set the name of you tex file independently of the default_filename.
